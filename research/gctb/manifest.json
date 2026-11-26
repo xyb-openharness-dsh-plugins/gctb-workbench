@@ -1,0 +1,72 @@
+{
+  "topic": "giant cell tumor of bone (GCTB · H3F3A G34W / Denosumab / Campanacci)",
+  "year": "2026",
+  "snapshotDate": "2026-11-27",
+  "tool": "unified-trial-mcp @ /Users/qinxiaoqiang/Downloads/unified_search_trials/dist/src/cli/main.js",
+  "queries": [
+    {
+      "keyword": "giant cell tumor of bone",
+      "note": "骨巨细胞瘤英文标准名"
+    },
+    {
+      "keyword": "giant cell tumor of bone OR denosumab",
+      "note": "GCTB 与地舒单抗联合检索"
+    },
+    {
+      "keyword": "denosumab giant cell tumor",
+      "note": "RANKL 抑制剂地舒单抗临床研究"
+    },
+    {
+      "keyword": "osteoclastoma denosumab",
+      "note": "破骨细胞瘤靶向检索"
+    },
+    {
+      "keyword": "骨巨细胞瘤",
+      "note": "中文标准名"
+    }
+  ],
+  "perSourceLimit": 25,
+  "recordCount": 57,
+  "relevantCount": 27,
+  "dbCount": 57,
+  "sourceStatusRows": 35,
+  "channels": [
+    {
+      "sourceId": "chinadrugtrials",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "xyb_chinadrugtrials_archive",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "chictr_online",
+      "state": "FAILED"
+    },
+    {
+      "sourceId": "chictr_pancreatic_archive",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "ctv",
+      "state": "SUCCESS"
+    },
+    {
+      "sourceId": "ictrp",
+      "state": "NEEDS_SETUP"
+    }
+  ],
+  "honesty": {
+    "offlineCorpora": "仅记录真实 MCP 在线通道终态，FAILED/TIMEOUT 不计入已查过",
+    "statusWording": "登记 ≠ 有效 ≠ 安全 ≠ 可入组；状态一律\"登记状态，未核实\"",
+    "mergeRule": "仅同一登记号（NCT/ChiCTR/CDE 等）合并，其余并排保留来源"
+  },
+  "files": {
+    "trials-2026.jsonl": {
+      "sha256": "5a141d3c077a03d339b13a8cb8c8c07e24969664e254b22bc50a006dfa4a8c7c"
+    },
+    "gctb_trials_2026.sqlite": {
+      "sha256": "f7f0085862ee1d008fc7ed91fbd4c9178859cef2a0321f84c8502b1aefcf6253"
+    }
+  }
+}

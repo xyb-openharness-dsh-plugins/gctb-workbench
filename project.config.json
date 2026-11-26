@@ -1,0 +1,18 @@
+{
+  "packageName": "@xyb-community/gctb-workbench",
+  "title": "小巨宝工作台 · 骨巨细胞瘤",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/gctb-workbench",
+  "description": "骨巨细胞瘤（GCTB · H3F3A G34W）患者与照护者工作台：病理与Campanacci分级建档、血钙磷与骨转换趋势、地舒单抗安全红线与治疗泳道、关节功能与肺转移随访",
+  "slug": "gctb",
+  "targetUsers": "骨巨细胞瘤（GCTB）患者及照护者",
+  "scenario": "H3F3A G34W病理确认、地舒单抗低钙与ONJ口腔安全监测、刮除术后MSTS功能与胸部CT随访、临床研究线索核对",
+  "completion": "M0-M9 全周期可安装交付并跑通数据目录、临床研究、档案新建与 MinerU 解析闭环",
+  "coreFlow": [
+    "H3F3A与Campanacci分级建档",
+    "钙磷骨转换与口腔安全监测",
+    "地舒单抗与手术康复随访",
+    "临床研究匹配与就诊提问清单"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.65
+}
